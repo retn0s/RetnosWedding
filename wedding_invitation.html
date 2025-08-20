@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Invitation</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: #fdf6f0;
+      color: #3a3a3a;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      padding: 40px;
+      text-align: center;
+      max-width: 700px;
+      width: 100%;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #a0522d;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin: 10px 0;
+    }
+    p {
+      font-size: 1.1rem;
+      margin: 8px 0;
+    }
+    .footer {
+      margin-top: 30px;
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+    a.button {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #a0522d;
+      color: #fff;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+    form {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    input, select, button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      width: 80%;
+      max-width: 400px;
+    }
+    button {
+      background: #a0522d;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #8b3e1b;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Wedding Invitation</h1>
+    <p>With great joy,</p>
+    <p>Mohammad Basri Bin Patara & Samsah Binti Suda</p>
+    <p>would like to invite you to celebrate the marriage of their beloved daughter</p>
+    <h2>Ratna Fatinah Binti Mohammad Basri</h2>
+    <h2>&amp;</h2>
+    <h2>Shafiq Bin Romli</h2>
+
+    <p>Date: 22 August 2026</p>
+    <p>Time: 11.30am – 4.30pm</p>
+    <p>Venue: Laman Masjid Suk</p>
+    <p>Full Address: Laman Masjid Suk, Lot 3557, Kampung Sungai Udang, 41250 Klang, Selangor</p>
+
+    <a class="button" href="https://maps.app.goo.gl/86qN9GpW2zygx25WA" target="_blank">View Directions</a>
+
+    <form onsubmit="event.preventDefault(); alert('Thank you for your RSVP!');">
+      <input type="text" name="guestName" placeholder="Your Name" required>
+      <select name="plusOne">
+        <option value="">Will you bring a plus one?</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select>
+      <button type="submit">RSVP</button>
+    </form>
+
+    <div class="footer">
+      <p>"Together with their families, Ratna & Shafiq look forward to sharing this special day with you."</p>
+    </div>
+  </div>
+</body>
+</html>
